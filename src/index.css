@@ -1,0 +1,12 @@
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@import "tailwindcss";
+
+body {
+  background-color: #1c1c1c;
+  color: #e5e5e5;
+  font-family: "Montserrat", sans-serif;
+}
+
+.jetbrains {
+  font-family: "JetBrains Mono", monospace;
+}
